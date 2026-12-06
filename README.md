@@ -13,3 +13,7 @@ TertiaStruthionum is an AI-driven Lean 4 formalization project built on [Foundat
 lake exe cache get
 lake build
 ```
+
+## Reviewing pull requests
+
+See [Running the PR review worker](.github/review/README.md) for operator setup and usage.

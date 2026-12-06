@@ -1,0 +1,6 @@
+repository = "FormalizedFormalLogic/TertiaStruthionum"
+label = "review-ready"
+workflow = "Lean Action CI"
+job = "build"
+poll_seconds = 300
+rubrics = ["correctness", "reuse", "generality", "api-design", "placement", "proof-quality"]
