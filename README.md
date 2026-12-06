@@ -1,14 +1,15 @@
 # TertiaStruthionum
 
-## GitHub configuration
+TertiaStruthionum is an AI-driven Lean 4 formalization project built on [Foundation](https://github.com/FormalizedFormalLogic/Foundation). It is intended as a counterpart to [AlphaCentauri](https://github.com/FormalizedFormalLogic/AlphaCentauri), focusing on set theory and second-order arithmetic. Its detailed scope is still being decided.
 
-To set up your new GitHub repository, follow these steps:
+## Structure
 
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
+- `FirstOrder/SetTheory`: set theory in first-order logic.
+- `Vorspiel`: supplementary definitions and theorems for Mathlib.
 
-After following the steps above, you can remove this section from the README file.
-# TertiaStruthionum
+## Building
+
+```sh
+lake exe cache get
+lake build
+```

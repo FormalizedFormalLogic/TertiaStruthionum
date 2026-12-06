@@ -1,1 +1,1 @@
-import TertiaStruthionum.Basic
+module  -- shake: keep-all --deprecated_module: ignore
