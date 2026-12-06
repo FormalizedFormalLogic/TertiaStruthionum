@@ -1,0 +1,19 @@
+name = "TertiaStruthionum"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["TertiaStruthionum"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[lean_lib]]
+name = "TertiaStruthionum"
+
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation"
+rev = "master"
