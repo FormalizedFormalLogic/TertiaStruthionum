@@ -24,6 +24,10 @@ just mk-all          # regenerate TertiaStruthionum.lean
 just import-graph    # the module import graph, as import_graph.{png,pdf,html}
 ```
 
+## Open problems
+
+The [list of open problems](https://formalizedformallogic.github.io/TertiaStruthionum/open-problems/open-problems.json) stated in TertiaStruthionum, each declared by `open_problem`, is published as a JSON file. [OpenProblem](https://github.com/FormalizedFormalLogic/open-problem) generates it from the environment on every push to `main`; run `just open-problems` to write it locally.
+
 ## Reviewing pull requests
 
 See [Running the PR review worker](.github/review/README.md) for operator setup and usage.
