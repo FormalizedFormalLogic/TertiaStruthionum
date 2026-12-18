@@ -29,3 +29,9 @@ rev = "main"
 name = "Forgive"
 git = "https://github.com/FormalizedFormalLogic/forgive"
 rev = "v4.37.0"
+
+# The command `open_problem`. Pinned to the tag naming our toolchain, as Forgive is.
+[[require]]
+name = "OpenProblem"
+git = "https://github.com/FormalizedFormalLogic/open-problem"
+rev = "v4.37.0"

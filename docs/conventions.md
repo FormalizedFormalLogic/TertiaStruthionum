@@ -72,9 +72,17 @@ rewrite, so it is written as if it were already there.
   [AlphaCentauri](https://github.com/FormalizedFormalLogic/AlphaCentauri) (its PR #107, fixed in its
   PR #112). A `statement-formalized` PR must run `#check @Name` on every `axiom` it adds
   and confirm the printed type keeps every intended hypothesis.
-- **No `axiom` in a `Basic.lean`.** As a rule, a `Basic.lean` holds only the
+- **Open problems are stated with `open_problem`, never as axioms.** An `axiom` is reserved for a
+  known theorem awaiting formalization: a statement of unknown truth may be false, or contradict a
+  known theorem together with another one. `open_problem Name := p`, from the package
+  [OpenProblem](https://github.com/FormalizedFormalLogic/open-problem) (`import OpenProblem`),
+  declares `def Name : Prop := p` and records it; it is not listed in `forgive.yml`. `Name` is the
+  name the theorem would carry, so that proving it keeps the name. The docstring is mandatory and
+  asks `p` as a question, then cites the source; it does not say that the problem is open. A result
+  that depends on an open problem takes it as a hypothesis `(h : Name)`.
+- **No `axiom` or `open_problem` in a `Basic.lean`.** As a rule, a `Basic.lean` holds only the
   definitions of its subject and the facts proved about them, which every other module of the
-  subject imports. An `axiom` goes in a module of its own, or in the module
+  subject imports. An `axiom` or an `open_problem` goes in a module of its own, or in the module
   of the results it is about, never in `Basic.lean`.
 - **Reuse before restating.** Foundation's theories, notations, definability classes, and
   hierarchies are the vocabulary, and AlphaCentauri's results on arithmetic and interpretations are
