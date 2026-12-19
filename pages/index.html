@@ -1,7 +1,8 @@
 <!doctype html>
 <!--
   The front page of the site of TertiaStruthionum. The deploy job of `.github/workflows/ci.yml` puts the
-  generated `import_graph.*` next to it.
+  generated files next to it, all addressed relative to this page: `open-problems/` and
+  `import_graph.*`.
 -->
 <html lang="en">
 
@@ -50,6 +51,16 @@
       </p>
     </header>
     <main>
+      <section class="card" id="open-problems">
+        <h2><a href="open-problems/open-problems.json">Open problems</a></h2>
+        <p>
+          The open problems stated in the library, each as a question with its sources and the Lean
+          proposition that states it.
+        </p>
+        <p class="actions">
+          <a class="button" href="open-problems/open-problems.json">JSON</a>
+        </p>
+      </section>
       <section class="card" id="import-graph">
         <h2><a href="import_graph.html">Import graph</a></h2>
         <p>

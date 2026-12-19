@@ -40,6 +40,11 @@ no-sorry:
 check-pr-title title:
     PR_TITLE={{ quote(title) }} python3 .github/scripts/check-pr-title.py
 
+# The library states no open problem yet; drop `--allow-empty` with the first one.
+open-problems:
+    lake exe open_problems TertiaStruthionum --repository FormalizedFormalLogic/TertiaStruthionum \
+      --output pages/open-problems/open-problems.json --allow-empty
+
 import-graph:
     lake exe graph --to TertiaStruthionum import_graph.png import_graph.pdf import_graph.html
 
