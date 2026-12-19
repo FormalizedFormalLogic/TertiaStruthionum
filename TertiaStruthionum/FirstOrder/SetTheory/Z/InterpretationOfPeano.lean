@@ -225,7 +225,6 @@ abbrev interpretationOfPeano : 𝗭 ⊳ 𝗣𝗔 where
     exact DirectTranslation.models_translate_of_mem hσ
 
 theorem Zermelo.incomplete (h : Consistent 𝗭) : Incomplete 𝗭 :=
-  have := h
   interpretationOfPeano.incomplete
 
 end FFL.FirstOrder.SetTheory
