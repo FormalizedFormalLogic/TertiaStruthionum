@@ -1,8 +1,11 @@
 module
 
-public import TertiaStruthionum.FirstOrder.SetTheory.NaturalNumberArithmetic
 public import AlphaCentauri.FirstOrder.LK.Interpretation.Basic
+public import AlphaCentauri.FirstOrder.LK.Interpretation.Undecidability
 public import Foundation.FirstOrder.Arithmetic.Schemata
+public import TertiaStruthionum.FirstOrder.Arithmetic.PA.Undecidability
+public import TertiaStruthionum.FirstOrder.SetTheory.NaturalNumberArithmetic
+public import TertiaStruthionum.FirstOrder.SetTheory.Z.Basic
 
 /-!
 # Interpretation of `𝗣𝗔` in `𝗭`
@@ -12,7 +15,7 @@ public import Foundation.FirstOrder.Arithmetic.Schemata
 
 namespace FFL.FirstOrder.SetTheory
 
-open DirectTranslation
+open DirectTranslation FFL.Entailment
 
 def isNaturalNumber : SetTheorySemisentence 1 := “x. ∃ w, !isω w ∧ x ∈ w”
 
@@ -220,5 +223,9 @@ abbrev interpretationOfPeano : 𝗭 ⊳ 𝗣𝗔 where
     apply complete 𝗭
     intro (V : Type) _ _ _
     exact DirectTranslation.models_translate_of_mem hσ
+
+theorem Zermelo.incomplete (h : Consistent 𝗭) : Incomplete 𝗭 :=
+  have := h
+  interpretationOfPeano.incomplete
 
 end FFL.FirstOrder.SetTheory

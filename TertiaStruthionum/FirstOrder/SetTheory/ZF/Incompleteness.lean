@@ -1,6 +1,6 @@
 module
 
-public import TertiaStruthionum.FirstOrder.SetTheory.Z.Incompleteness
+public import TertiaStruthionum.FirstOrder.SetTheory.Z.InterpretationOfPeano
 public import TertiaStruthionum.FirstOrder.SetTheory.ZF.Basic
 
 /-!
