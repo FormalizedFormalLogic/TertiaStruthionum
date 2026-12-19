@@ -25,7 +25,7 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "1dfdfca5a152ef28547ce6f93d31c95b2fb63963",
+   "rev": "07ee28bd416618a4d9ced5ee1ecf8dc2dee74d53",
    "name": "AlphaCentauri",
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
