@@ -37,9 +37,6 @@ no-sorry:
     fi
     echo "no-sorry: ok"
 
-check-pr-title title:
-    PR_TITLE={{ quote(title) }} python3 .github/scripts/check-pr-title.py
-
 # The library states no open problem yet; drop `--allow-empty` with the first one.
 open-problems:
     lake exe open_problems TertiaStruthionum --repository FormalizedFormalLogic/TertiaStruthionum \
