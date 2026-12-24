@@ -2,7 +2,7 @@
 
 TertiaStruthionum is an AI-driven Lean 4 formalization project built on [Foundation](https://github.com/FormalizedFormalLogic/Foundation). It is intended as a counterpart to [AlphaCentauri](https://github.com/FormalizedFormalLogic/AlphaCentauri), focusing on set theory and second-order arithmetic. Its detailed scope is still being decided.
 
-Humans decide what to formalize, one GitHub issue at a time; AI agents write, review and maintain the Lean code. The process is [`docs/workflow.md`](docs/workflow.md), the contract for agents is [`AGENTS.md`](AGENTS.md), and the code conventions are [`docs/conventions.md`](docs/conventions.md).
+Humans decide what to formalize, one GitHub issue at a time; AI agents write, review and maintain the Lean code. The contract for agents is [`AGENTS.md`](AGENTS.md), and the process and the code conventions are those of [autoreview](https://github.com/FormalizedFormalLogic/autoreview).
 
 ## Structure
 
