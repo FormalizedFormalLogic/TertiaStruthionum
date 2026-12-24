@@ -36,7 +36,6 @@ jobs:
           lake --version
           lean --version
 
-      - run: lake build Foundation
       - run: lake build TertiaStruthionum --wfail
 
       - name: Audit axioms
