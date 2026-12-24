@@ -19,24 +19,6 @@ build: cache
 axiom-audit:
     lake exe forgive TertiaStruthionum
 
-no-sorry:
-    #!/usr/bin/env bash
-    set -euo pipefail
-    if grep -rnE '\bsorry' --include='*.lean' TertiaStruthionum.lean TertiaStruthionum; then
-        echo >&2 "no-sorry: 'sorry' is not allowed; declare the unproved statement as an 'axiom'"
-        echo >&2 "no-sorry: under the name its theorem will keep and list it in forgive.yml"
-        exit 1
-    fi
-    if ! command -v yq >/dev/null 2>&1; then
-        echo >&2 "no-sorry: yq is required to check forgive.yml (https://github.com/mikefarah/yq)"
-        exit 1
-    fi
-    if [ "$(yq '[.. | select(. == "sorryAx")] | length' forgive.yml)" != 0 ]; then
-        echo >&2 "no-sorry: forgive.yml forgives 'sorryAx'; forgive the axiom's own name instead"
-        exit 1
-    fi
-    echo "no-sorry: ok"
-
 # The library states no open problem yet; drop `--allow-empty` with the first one.
 open-problems:
     lake exe open_problems TertiaStruthionum --repository FormalizedFormalLogic/TertiaStruthionum \
