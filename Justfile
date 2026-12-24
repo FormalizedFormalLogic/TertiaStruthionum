@@ -37,12 +37,6 @@ no-sorry:
     fi
     echo "no-sorry: ok"
 
-check-pr-title title:
-    #!/usr/bin/env bash
-    set -euo pipefail
-    script=$(curl -fsSL https://raw.githubusercontent.com/FormalizedFormalLogic/automation/main/scripts/check-pr-title.py)
-    PR_TITLE={{ quote(title) }} python3 -c "$script"
-
 # The library states no open problem yet; drop `--allow-empty` with the first one.
 open-problems:
     lake exe open_problems TertiaStruthionum --repository FormalizedFormalLogic/TertiaStruthionum \
