@@ -1,7 +1,8 @@
 # Bibliography for TertiaStruthionum, in Hayagriva YAML format.
 # https://github.com/typst/hayagriva/blob/main/docs/file-format.md
 #
-# The keys are the citation keys used in docstrings, e.g. `- [Jec03, Theorem 9.1]`;
-# see docs/conventions.md. Entries are sorted by key. The first entry replaces the `{}` below.
+# The keys are the citation keys used in docstrings, e.g. `- [Jec03]`; see
+# https://github.com/FormalizedFormalLogic/automation.
+# Entries are sorted by key. The first entry replaces the `{}` below.
 
 {}
