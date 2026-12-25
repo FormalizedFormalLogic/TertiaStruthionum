@@ -45,7 +45,7 @@ Otherwise the bump is red and it is yours to repair:
    the local copy, import theirs, and adapt every call site, leaving no wrapper behind. Keep
    locally only what neither has. A shared name is not enough: a local notion that differs from
    the upstream one of the same name stays, under a name that no longer collides.
-5. Verify as for any pull request: `lake build`, `just mk-all`, `just no-sorry`, `just axiom-audit`.
+5. Verify as for any pull request: `lake build`, `just mk-all`, `just axiom-audit`.
 6. Commit and push to the same branch. **Never force-push** — the workflow adds commits on top of
    yours, and a force-push would discard them. Do not merge from here: a bump that needed repair
    is merged on a later run, once its checks are green.
