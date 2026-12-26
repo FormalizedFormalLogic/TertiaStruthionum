@@ -49,7 +49,7 @@ never write notes to a `.local/` inside a worktree, which is lost with it.
 ## Particular to TertiaStruthionum
 
 - **Code goes only in `TertiaStruthionum/` and `TertiaStruthionum.lean`**, the root module. `.github/`, `lakefile.toml`, `Justfile`, `README.md` and `AGENTS.md` are human-owned.
-- **Generic material**: what is destined for Foundation goes to the mirrored path of the file it belongs with. `TertiaStruthionum/Vorspiel/`, like Foundation's, takes what mentions no notion of Foundation.
+- **Generic material**: what is destined for Foundation goes to the mirrored path of the file it belongs with. `TertiaStruthionum/Vorspiel/`, like Foundation's, takes what is reusable outside the construction at hand and mentions no notion of Foundation.
 - **Search before defining**: Foundation, AlphaCentauri and Mathlib.
 - **Before a pull request**, build with `lake build TertiaStruthionum --wfail`.
 - **Reference texts** are `.local/references/<key>.pdf` for the keys of `references.yml`.
